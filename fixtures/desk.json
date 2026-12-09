@@ -1,0 +1,37 @@
+{
+  "catalogs": {
+    "ref": "pen-1908",
+    "maker": "恒墨",
+    "model": "No.4",
+    "decade": 1908
+  },
+  "nibs": {
+    "ref": "nib-1908",
+    "catalog_key": "pen-1908",
+    "grade": "F",
+    "width": 45,
+    "catalogs": "pen-1908"
+  },
+  "translations": {
+    "ref": "tr-1908",
+    "nib_key": "nib-1908",
+    "language": "de",
+    "term": "fein",
+    "approved": true,
+    "nibs": "nib-1908"
+  },
+  "queries": {
+    "ref": "ask-1908",
+    "translation_key": "tr-1908",
+    "buyer": "沐藏",
+    "year": 2026,
+    "translations": "tr-1908"
+  },
+  "appraisals": {
+    "ref": "app-1908",
+    "query_key": "ask-1908",
+    "evidence": "刻痕照片",
+    "confidence": 94,
+    "queries": "ask-1908"
+  }
+}
