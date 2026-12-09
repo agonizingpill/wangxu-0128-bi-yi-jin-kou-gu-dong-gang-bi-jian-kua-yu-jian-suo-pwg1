@@ -34,27 +34,25 @@ OPERATIONS = {
 }
 
 # Reads and policy-sensitive outcomes observe the newest upstream versions.
+# The five publication commands instead honor idempotency keys: retrying an
+# identical signed sheet replays the stored reply instead of issuing again.
 NO_REPLAY = frozenset({
     'inspect-catalog',
     'history-catalog',
     'withdraw-catalog',
     'list-catalog',
-    'nib',
     'inspect-nib',
     'history-nib',
     'withdraw-nib',
     'list-nib',
-    'translation',
     'inspect-translation',
     'history-translation',
     'withdraw-translation',
     'list-translation',
-    'query',
     'inspect-query',
     'history-query',
     'withdraw-query',
     'list-query',
-    'appraisal',
     'inspect-appraisal',
     'history-appraisal',
     'withdraw-appraisal',
